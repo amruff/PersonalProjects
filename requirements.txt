@@ -1,0 +1,2 @@
+# Only needed for the AI chat. The dashboard uses the standard library.
+anthropic>=1,<2
